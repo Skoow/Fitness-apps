@@ -117,6 +117,12 @@ var ICONS={
     seatedDip:'<rect x="8" y="8" width="48" height="48" rx="4" fill="C" opacity=".1" stroke="C" stroke-width="1.5"/><rect x="20" y="12" width="24" height="10" rx="2" fill="C" opacity=".25"/><rect x="6" y="30" width="10" height="6" rx="2" fill="C" opacity=".4"/><rect x="48" y="30" width="10" height="6" rx="2" fill="C" opacity=".4"/><circle cx="32" cy="22" r="4" fill="C"/><path d="M28 26L20 40" stroke="C" stroke-width="4" stroke-linecap="round"/><path d="M36 26L44 40" stroke="C" stroke-width="4" stroke-linecap="round"/><path d="M28 30L36 30" stroke="C" stroke-width="3" stroke-linecap="round"/><path d="M20 40L18 52" stroke="C" stroke-width="3.5" stroke-linecap="round"/><path d="M44 40L46 52" stroke="C" stroke-width="3.5" stroke-linecap="round"/>',
     treadmill:'<line x1="4" y1="56" x2="60" y2="56" stroke="C" stroke-width="1" opacity=".3"/><path d="M6 50L54 32" stroke="C" stroke-width="5" stroke-linecap="round" opacity=".35"/><line x1="8" y1="50" x2="8" y2="56" stroke="C" stroke-width="3" stroke-linecap="round"/><line x1="52" y1="34" x2="52" y2="56" stroke="C" stroke-width="3" stroke-linecap="round"/><line x1="50" y1="34" x2="46" y2="14" stroke="C" stroke-width="2.5" stroke-linecap="round"/><line x1="40" y1="16" x2="52" y2="12" stroke="C" stroke-width="2.5" stroke-linecap="round"/><circle cx="28" cy="12" r="4" fill="C"/><path d="M26 16L24 28" stroke="C" stroke-width="3.5" stroke-linecap="round"/><path d="M26 20L40 16" stroke="C" stroke-width="3" stroke-linecap="round"/><path d="M26 20L20 26" stroke="C" stroke-width="3" stroke-linecap="round"/><path d="M24 28L30 40" stroke="C" stroke-width="3.5" stroke-linecap="round"/><path d="M24 28L16 38" stroke="C" stroke-width="3.5" stroke-linecap="round"/>',
 };
+// REGLES DU PROGRAMME D'ANTHONY (a respecter a chaque mise a jour) :
+//  - 7 exercices MAX par jour (cardio compris).
+//  - Pas d'exercices trop similaires le MEME jour (un meme exo sur des jours differents est OK).
+//  - Toujours au moins 1 fois par semaine : des DIPS et des TRACTIONS.
+//  - Chaque cycle cible une zone en priorite (cycle actuel : bras complets + abdos + ventre),
+//    le reste du corps garde ses exercices pour rester homogene.
 var P=[
   {id:'lun',dow:0,label:'LUN',name:'Pectoraux — Triceps',sub:'2 Abdos · 2 Pecs · 2 Triceps · Cardio',color:'#ff4d1c',exercises:[
     {id:'ab_mer',reps:'4×10–15',name:'Ab Machine (Crunch)',icon:'abMachine',cat:'assist',tip:'Enroule le buste vers le bas, contraction 1 sec - Abdos (grand droit) - Remonte lentement'},
