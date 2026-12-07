@@ -126,7 +126,7 @@ var ICONS={
 var P=[
   {id:'lun',dow:0,label:'LUN',name:'Pectoraux — Triceps',sub:'2 Abdos · 2 Pecs · 2 Triceps · Cardio',color:'#ff4d1c',exercises:[
     {id:'ab_mer',reps:'4×10–15',name:'Ab Machine (Crunch)',icon:'abMachine',cat:'assist',tip:'Enroule le buste vers le bas, contraction 1 sec - Abdos (grand droit) - Remonte lentement'},
-    {id:'hangingKneeLun',reps:'3×10–15',name:'Hanging Knee Raise',icon:'abMachine',cat:'free',isBW:true,tip:'Suspendu a la barre (ou sur la chaise romaine, avant-bras sur les coussins) - Remonte les genoux vers la poitrine en enroulant le bassin - Bas du ventre - Descente lente 2 sec, sans te balancer'},
+    {id:'legRaiseLun',reps:'3×12–15',name:'Lying Leg Raise (genoux fléchis)',icon:'abMachine',cat:'free',isBW:true,tip:'Allonge sur le dos au sol ou sur un banc, mains sous les fesses, genoux flechis a 90 degres - Monte les genoux vers la poitrine puis redescends lentement sans toucher le sol - Bas du ventre, bas du dos colle au sol - Trop facile ? tends un peu plus les jambes'},
     {id:'dbBenchLun',reps:'4×6–10',name:'Dumbbell Bench Press',icon:'bench',cat:'free',isDB:true,tip:'Allonge sur banc plat, un haltere dans chaque main - Descends les halteres a hauteur de poitrine, coudes a 45 degres - Pousse en rapprochant les halteres en haut - Pecs complets, amplitude plus grande qu a la machine'},
     {id:'dipsLun',reps:'4×6–12',name:'Parallel Bar Dips',icon:'seatedDip',cat:'free',isBW:true,tip:'Poids du corps, buste penche en avant - Descente coudes a 90 degres, remonte sans verrouiller - Pecs bas + triceps - Progresse en ajoutant des reps, puis une descente lente sur 3 sec'},
     {id:'cableOverheadTriLun',reps:'4×10–15',name:'Cable Overhead Triceps Extension',icon:'overhead',cat:'semi',pair:'tri',tip:'Poulie haute, corde derriere la tete - Coudes fixes pres des oreilles, descends loin derriere la tete (etirement max) - Chef long du triceps : remplit tout l arriere du bras - Superset avec le Pushdown : meme poulie, MEME CORDE, rien a changer'},
@@ -135,7 +135,7 @@ var P=[
   ]},
   {id:'mer',dow:1,label:'MAR',name:'Dos — Biceps',sub:'2 Abdos · 2 Dos · 2 Biceps · Cardio',color:'#3d8bff',exercises:[
     {id:'sidePlankJeu',reps:'4×30–45 sec',name:'Side Plank',icon:'abMachine',cat:'free',isBW:true,isUni:true,tip:'Sur le coude et le bord du pied, corps bien droit - Hanches hautes, ne les laisse pas tomber - Obliques et taille en gainage statique - Chaque cote'},
-    {id:'hangingKneeMar',reps:'3×10–15',name:'Hanging Knee Raise',icon:'abMachine',cat:'free',isBW:true,tip:'Suspendu a la barre (ou sur la chaise romaine, avant-bras sur les coussins) - Remonte les genoux vers la poitrine en enroulant le bassin - Bas du ventre - Descente lente 2 sec, sans te balancer'},
+    {id:'legRaiseMar',reps:'3×12–15',name:'Lying Leg Raise (genoux fléchis)',icon:'abMachine',cat:'free',isBW:true,tip:'Allonge sur le dos au sol ou sur un banc, mains sous les fesses, genoux flechis a 90 degres - Monte les genoux vers la poitrine puis redescends lentement sans toucher le sol - Bas du ventre, bas du dos colle au sol - Trop facile ? tends un peu plus les jambes'},
     {id:'pullupMar',reps:'4×6–10',name:'Assisted Pull-Up Machine',icon:'pullup',cat:'assist',lowerIsBetter:true,tip:'Traction assistee, prise large - Tire le corps vers le haut, menton au-dessus de la barre - Grand dorsal (largeur) - Le poids AIDE : pour progresser, BAISSE le poids (moins d aide)'},
     {id:'seatedCableRowMar',reps:'4×8–12',name:'Divergent Seated Row',icon:'seatedRow',cat:'assist',tip:'Poitrine contre le pad, tire les poignees vers le ventre - Coudes pres du corps - Milieu du dos et rhomboides (epaisseur)'},
     {id:'preacherCurlJeu',reps:'4×8–12',name:'EZ Preacher Curl',icon:'preacher',cat:'free',isDB:true,tip:'Pupitre, barre EZ, aisselles collees au coussin - Descends jusqu a bras presque tendu, pause 1 sec en bas - Bas du biceps (comble le creux pres du coude) - DERNIERE SERIE : a l echec, ajoute 5-6 demi-reps dans la moitie basse'},
@@ -176,7 +176,7 @@ var CONFIG={
   storagePrefix:'anthony_',
   title:'ANTHONY',
   accentColor:'#ff4d1c',
-  configVersion:30,
+  configVersion:31,
   deadline:'2027-01-28',
   deadlineLabel:'RÉVISION DU PROGRAMME',
   deadlineDateText:'28 Janvier 2027',
